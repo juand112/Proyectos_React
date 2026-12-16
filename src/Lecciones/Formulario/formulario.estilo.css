@@ -1,0 +1,131 @@
+/* ============================================
+    Formulario.css
+    Estilos para el componente <Formulario />
+   ============================================ */
+
+/* Contenedor de página (opcional: solo si el form
+   va a ocupar toda la pantalla centrado) */
+.formulario-pagina {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    background: #f4f6f8;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Tarjeta del formulario */
+    .formulario {
+    width: 100%;
+    max-width: 360px;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+    }
+
+    .formulario__titulo {
+    margin: 0 0 1.25rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    }
+
+    /* Agrupación label + input */
+    .formulario__grupo {
+    margin-bottom: 1rem;
+    }
+
+    .formulario__label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    }
+
+    .formulario__input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #111827;
+    background: #ffffff;
+    border: 1px solid #ccd3da;
+    border-radius: 8px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .formulario__input::placeholder {
+    color: #9ca3af;
+    }
+
+    .formulario__input:hover {
+    border-color: #b0bac4;
+    }
+
+    .formulario__input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 我应该3px rgba(59, 130, 246, 0.2);
+    }
+
+    /* Estado de error (añade la clase desde React) */
+    .formulario__input--error {
+    border-color: #ef4444;
+    }
+
+    .formulario__input--error:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+    }
+
+    .formulario__error {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    color: #ef4444;
+    }
+
+    /* Botón */
+    .formulario__boton {
+    width: 100%;
+    padding: 0.7rem;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    color: #ffffff;
+    background: #3b82f6;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.05s ease;
+    }
+
+    .formulario__boton:hover {
+    background: #2563eb;
+    }
+
+    .formulario__boton:active {
+    transform: scale(0.99);
+    }
+
+    .formulario__boton:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+    }
+
+    .formulario__boton:disabled {
+    background: #93c5fd;
+    cursor: not-allowed;
+    }
+
+    /* Responsive: en móviles muy pequeños reducimos padding */
+    @media (max-width: 400px) {
+    .formulario {
+        padding: 1.25rem;
+    }
+}
